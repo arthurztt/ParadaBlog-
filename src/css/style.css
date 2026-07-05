@@ -4,29 +4,86 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    background-color: #010811;
     color: #fff;
     font-family: "Lato", sans-serif;
     font-weight: 400;
 }
 
+main {
+    background-color: #010811;
+}
+
 main > header > nav {
     display: flex;
     justify-content: flex-end;
-    padding: 15px;
+    padding: 15px;   
+    position: fixed;
+    top: 0;
+    right: 0;   
 }
 
 nav > ul > li {
     list-style-type: none;
+
 }
 
 .main-feed {
+    height: 100vh;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     
 }
 
+aside {
+    width: 150px;
+    height: 65vh;
+    background-color: #010811;
+    margin-top: 55px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    overflow-y: auto;
+}
+.profile > img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.feed{
+    width: 75%;
+    height: 80vh;
+    border-radius: 20px;
+    padding: 55px;
+    background-color: #0b2545;
+}
+
+.feed > .create-post-box {
+    width: 50%;
+    padding: 25px 35px 35px 35px;
+    gap: 15px;
+    border: 1px solid #0b132b;
+    border-radius: 20px;
+    background-color: #2D588D;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.create-post-box > button {
+    width: 170px;
+    height: 30px;
+    border: none;
+    border: 1px solid #0D4338;
+    border-radius: 10px;
+    background-color: #219C69;
+}
+
+.feed > article {
+    margin-bottom: 20px;
+}
 /* 
 .figtree-<uniquifier> {
   font-family: "Figtree", sans-serif;
